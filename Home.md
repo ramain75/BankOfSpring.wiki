@@ -11,3 +11,5 @@ This is the wiki for the BankOfSpring 'project', that we're going to build up ov
       also do an annotation based version if you have read forward sufficiently.
     * Wire a property using configuration to replace `Hello World` with `Hello <YourName>`.
     * Write a JUnit test to prove this works.
+
+1. Download, install and get familiar with [Apache Derby](https://db.apache.org/derby/). We will use this in later weeks.
