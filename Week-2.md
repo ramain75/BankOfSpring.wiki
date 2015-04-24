@@ -9,8 +9,8 @@ Please try to do the following over the coming week:
  1. Read chapter 2 of Spring in Action (Third Edition).
  1. Branch from the template application from the [week2-initial](../tree/week2-initial) branch.
  1. Add Bank of Spring entity classes as per the diagram below (`User`, `Customer`, `Account`, `AccountTransaction`).
- 1. For now, autowire a `User` as the logged in user. We will change this when we do security in a later week.
- 1. Autowire a `Customer` and inject an `Account`.
+ 1. For now, wire a `User` as the user of the application. We will change this when we do security in a later week.
+ 1. Wire a `Customer` and inject an `Account`.
  1. Create a `BankService` interface containing:
     1. `boolean debit(User loggedInUser, Account fromAccount, Account toAccount, long)`
     1. `boolean credit(User loggedInUser, Account toAccount, Account fromAccount, long)` 
