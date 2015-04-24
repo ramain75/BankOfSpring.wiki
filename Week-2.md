@@ -1,3 +1,12 @@
+This week, we will be starting to create a basic application for managing bank accounts. The aim of this week's exercises is to set up some basic classes and operations and practice springifying and wiring the classes created.
+
+A `BankService` will manage bank accounts. For now, this will not manage transactions or be connected to a database, but it does lay the foundations for a service tier that we can connect to via a command line Spring application, a Spring MVC webapp, SOAP and Webservices in subsequent weeks. 
+
+In subsequent weeks, we will use these classes as the basis for applications that we will add logging to (via aspects), persist to a database and use to manage atomic transactions.
+
+Please try to do the following over the coming week:
+
+ 1. Read chapter 2 of Spring in Action (Third Edition).
  1. Branch from the template application from the [week2-initial](../tree/week2-initial) branch.
  1. Add Bank of Spring entity classes as per the diagram below (`User`, `Customer`, `Account`, `AccountTransaction`).
  1. For now, autowire a `User` as the logged in user. We will change this when we do security in a later week.
