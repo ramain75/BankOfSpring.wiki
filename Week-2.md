@@ -2,10 +2,10 @@
  1. Add Bank of Spring entity classes as per the diagram below (`User`, `Customer`, `Account`, `AccountTransaction`).
  1. For now, autowire a `User` as the logged in user. We will change this when we do security in a later week.
  1. Autowire a `Customer` and inject an `Account`.
- 1. Create a `BankOperation` interface containing:
+ 1. Create a `BankService` interface containing:
     1. `boolean debit(User loggedInUser, Account fromAccount, Account toAccount, long)`
     1. `boolean credit(User loggedInUser, Account toAccount, Account fromAccount, long)` 
- 1. Implement `BankOperation`.
+ 1. Implement `BankService`.
     1. `boolean debit(User loggedInUser, Account fromAccount, Account toAccount, long)` should:
        1. Check the `User` is valid (for the purposes of this week, just check not null). If not valid, throw a `RuntimeException`.
        1. Check the number of pence given is positive. If not, throw a `RuntimeException`.
@@ -20,7 +20,7 @@
        1. Create an `AccountTransaction` object representing the transaction and add it to the `toAccount`. The `fromAccount` for the purpose of the credit is just where the money is coming from. If it is being deposited (i.e. cash), this would be null. 
        1. The act of adding the `AccountTransaction` to the `Account` should update the balance.
        1. Return `true`.
- 1. Test `BankOperation`.
+ 1. Test `BankService`.
  1. Create a merge request into the [week2](../tree/week2) branch.
 
 TODO: Add ERD/Class Diagram.
