@@ -1,5 +1,3 @@
-## Week 1
-
 1. Read chapter 1 of Spring in Action (Third Edition).
 1. Create a mavenised, springified HelloWorld application. 
 
