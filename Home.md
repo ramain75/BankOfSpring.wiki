@@ -4,5 +4,5 @@ This is the wiki for the BankOfSpring 'project', that we're going to build up ov
 
 ## Objectives by week
 
- * [Week 1](../Week-1)
- * [Week 2](../Week-2)
+ * [Week 1](Week-1)
+ * [Week 2](Week-2)
