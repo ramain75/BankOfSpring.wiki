@@ -14,11 +14,9 @@ In subsequent weeks, we will use these classes as the basis for applications tha
 Please try to do the following over the coming week:
 
  1. Read chapter 2 of Spring in Action (Third Edition).
- 1. Branch from the template application from the [week2-initial](../tree/week2-initial) branch.
+ 1. Branch from the template application from the [week2-initial](../tree/week2-initial) branch and follow steps 3-6, below; or branch from [week2-ram-src](../tree/week2-ram-src) and go straight to step 7, depending on whether you want to implement your own source classes or just to springify your application and test it.
  1. In the classes you write, don't use Spring annotations for now. We will add these in a later week.
  1. Add Bank of Spring entity classes as per the diagram above (`User`, `Customer`, `Account`, `AccountTransaction`).
- 1. For now, wire an instance of `User` in your Spring Context file as the user of the application. We will change this when we do security in a later week.
- 1. In your Spring Context file, explicitly wire at least one `Customer` and give that customer an `Account`.
  1. Create a `BankService` interface containing:
     1. `boolean debit(User loggedInUser, Account fromAccount, Account toAccount, long amount)`
     1. `boolean debit(User loggedInUser, Account fromAccount, long amount)`
@@ -43,6 +41,9 @@ Please try to do the following over the coming week:
        1. Return `true`.
        1. **Note that the `fromAccount` is provided to this method only so that it is able to create the `AccountTransaction` object for the credit and we then don't have to update the interface. Do not debit the `fromAccount`. We will do this as part of a compound operation in a future week.**
     1. `boolean credit(User loggedInUser, Account toAccount, long amount)` should call the above form passing null for the `fromAccount` (to be used for counter credits).
- 1. Test `BankService`.
+ 1. In your Spring Context file, explicitly, wire an instance of `User` (or you can just use a `Customer`) in your Spring Context file as the user of the application. We will change this when we do security in a later week.
+ 1. Wire at least one `Customer` and give that customer some `Account` instances.
+ 1. Wire a `BankService`.
+ 1. Write Junit tests to prove your `BankService` works with your Spring Context file.
  1. Create a merge request into the [week2](../tree/week2) branch.
 
