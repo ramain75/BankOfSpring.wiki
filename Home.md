@@ -6,3 +6,4 @@ This is the wiki for the BankOfSpring 'project', that we're going to build up ov
 
  * [Week 1](Week-1)
  * [Week 2](Week-2)
+ * [Week 3](Week-3)
