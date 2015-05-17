@@ -7,4 +7,4 @@ The objective this week is to use aspect oriented Spring to add auditing/logging
 1. Update your tests to assert that auditing has been performed.
 1. If you've not yet become familiar with [Apache Derby](https://db.apache.org/derby/), look into this now as we move onto database access next week.
 
-The work performed should be based upon the [week4-initial](https://github.com/ramain75/BankOfSpring/branches) branch (once available).
+The work performed should be based upon the [week4-initial](https://github.com/ramain75/BankOfSpring/tree/week4-initial) branch.
