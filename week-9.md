@@ -1,4 +1,4 @@
-Read chapter 8 working with spring web flow
+* Read chapter 8 working with spring web flow
 
 * Write a web flow for the transfer process that can cope with transfer between your own accounts and with account from another customer.
 
