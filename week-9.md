@@ -6,7 +6,7 @@
 
 * Page 2 Choose to transfer to your own account or to someone else
 
-* Page 2A if it someone else choose the user
+* Page 2A if it someone else choose the customer
 
 * Page 3 Select the account from a list of accounts (should exclude the from account if transfer from your account)
 
